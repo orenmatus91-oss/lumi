@@ -192,7 +192,9 @@ body {
 /* ── TOPBAR ── */
 #topbar {
   display: flex; align-items: center; gap: 8px;
-  height: 54px; padding: 0 14px;
+  min-height: 54px;
+  padding: env(safe-area-inset-top, 20px) 14px 0 14px;
+  padding-top: max(env(safe-area-inset-top, 0px), 28px);
   background: rgba(10,5,0,0.8);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
